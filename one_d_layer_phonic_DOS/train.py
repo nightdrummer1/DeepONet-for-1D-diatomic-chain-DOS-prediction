@@ -155,7 +155,7 @@ def visualize_prediction(model, test_raw, config, idx=0):
     plt.title(f'Phonon DOS Prediction (Test Config {idx})')
     plt.legend()
     plt.grid(True)
-    plt.savefig(f'picture/{idx}.png')
+    plt.savefig(f'result_picture/{idx}.png')
     plt.show()
 
     # 计算相对 L2 误差
@@ -201,7 +201,7 @@ if __name__ == "__main__":
     plt.legend()
     plt.grid(True)
     plt.title('Training History')
-    plt.savefig('picture/train_history.png')
+    plt.savefig('result_picture/train_history.png')
     plt.show()
 
     # 测试：随机选几个测试构型可视化
